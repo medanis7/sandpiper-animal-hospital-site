@@ -1,0 +1,18 @@
+# Local secrets and tooling
+telegram-bridge.ps1
+.env
+.env.*
+node_modules/
+.wrangler/
+.wrangler*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+_archive/

@@ -1,0 +1,261 @@
+{
+  "site": {
+    "name": "Sandpiper Animal Hospital",
+    "short_name": "Sandpiper",
+    "tagline": "At Sandpiper Animal Hospital, we treat your pets as if they were our own.",
+    "city": "Port St. Lucie, FL",
+    "language": "en",
+    "logo": "images/client/logo-mark.png",
+    "phone_display": "(772) 337-0801",
+    "phone_link": "+17723370801",
+    "whatsapp": "17723370801",
+    "email": "info@sandpiperanimalhospital.com",
+    "address": "1833 SE Port St Lucie Blvd, Port St. Lucie, FL 34952",
+    "maps_query": "1833 SE Port St Lucie Blvd, Port St. Lucie, FL 34952",
+    "maps_link": "https://www.google.com/maps/search/?api=1&query=1833+SE+Port+St+Lucie+Blvd+Port+St+Lucie+FL+34952",
+    "maps_embed": "https://www.google.com/maps?q=1833+SE+Port+St+Lucie+Blvd,+Port+St+Lucie,+FL+34952&output=embed",
+    "rating": "4.4",
+    "review_count": "37+"
+  },
+  "topbar": {
+    "items": [
+      { "icon": "pin", "text": "1833 SE Port St Lucie Blvd, Port St. Lucie, FL 34952", "link": "https://www.google.com/maps/search/?api=1&query=1833+SE+Port+St+Lucie+Blvd+Port+St+Lucie+FL+34952" },
+      { "icon": "clock", "text": "Mon–Fri 8:00 AM – 5:00 PM · Sat 8:00 AM – 1:00 PM", "link": "#visit" }
+    ]
+  },
+  "nav": [
+    { "label": "About", "href": "#about" },
+    { "label": "Services", "href": "#services" },
+    { "label": "New Patients", "href": "#new-patients" },
+    { "label": "FAQ", "href": "#faq" },
+    { "label": "Visit Us", "href": "#visit" }
+  ],
+  "hero": {
+    "eyebrow": "Port St. Lucie's neighborhood veterinary hospital",
+    "title": "We treat your pets as if they were our own",
+    "text": "Compassionate, full-service companion animal care led by Dr. Richard Strauss, DVM. Preventive medicine, dermatology, surgery, dentistry and diagnostics, all under one calm, spotless roof.",
+    "image": "images/client/clinic-exterior.jpg",
+    "image_alt": "The Sandpiper Animal Hospital building on SE Port St Lucie Blvd",
+    "primary_cta": { "label": "Request an Appointment", "href": "#appointment" },
+    "secondary_cta": { "label": "Call (772) 337-0801", "href": "tel:+17723370801" },
+    "badges": [
+      { "value": "1986", "label": "Practicing since" },
+      { "value": "2011", "label": "Hospital opened" },
+      { "value": "4.4/5", "label": "37+ Google reviews" }
+    ],
+    "quote": "Rescuing one animal will not change the world. But for that animal the world will be forever changed."
+  },
+  "marquee": [
+    "Wellness & Preventive Care",
+    "Veterinary Dermatology",
+    "Surgery & Laser Therapy",
+    "Dental Cleanings",
+    "X-Rays & Blood Work",
+    "Online Pharmacy & Home Delivery"
+  ],
+  "about": {
+    "eyebrow": "Meet your veterinarian",
+    "title": "A familiar face in Port St. Lucie since 1986",
+    "paragraphs": [
+      "Dr. Richard Strauss was born and raised in Stuart, next door to the Humane Society. He spent his school years and weekends volunteering at the animal shelter, cleaning, feeding and finding adoptive homes for rescue pets. That early love of animals carried him to Purdue University, where he graduated from veterinary school in 1986.",
+      "He founded Morningside Animal Hospital in Port St. Lucie in 1987 and practiced there until 2000. In 2011 he took the hospital back, renamed it Sandpiper Animal Hospital, completed extensive renovations and reopened that December with a focus on companion animal care.",
+      "Today the practice is small on purpose. You see the same doctor, the same familiar faces at the front desk, and you get the kind of unhurried attention that only comes from a neighborhood hospital."
+    ],
+    "image": "images/client/dr-richard-strauss.jpg",
+    "image_alt": "Dr. Richard Strauss, DVM, with a horse",
+    "image_caption": "Dr. Richard Strauss, DVM · Purdue University, Class of 1986",
+    "team": [
+      {
+        "name": "Dr. Richard Strauss, DVM",
+        "role": "Veterinarian & Owner",
+        "image": "images/client/dr-richard-strauss.jpg",
+        "bio": "Purdue graduate, practicing in Port St. Lucie since 1986. Known for calm, gentle handling and clear explanations."
+      },
+      {
+        "name": "Lori",
+        "role": "Office Manager",
+        "image": "images/client/lori-office-manager.jpg",
+        "bio": "Has been with Sandpiper since the doors opened. Raised in Alaska, now at home in Florida with dogs, cats and tortoises."
+      }
+    ],
+    "pillars": [
+      { "icon": "heart", "title": "Treated like family", "text": "The whole team lives by one rule: your pet is cared for the way we would care for our own." },
+      { "icon": "shield", "title": "Prevention first", "text": "We would rather prevent a problem than treat one, and we tailor vaccines to your pet's real lifestyle and risk." },
+      { "icon": "sparkle", "title": "Spotless and calm", "text": "A clean, quiet facility and unhurried appointments, because nervous pets do better without chaos." }
+    ]
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Complete care for the animals you love",
+    "text": "Six focused service areas, one familiar team. Tap any card to see what is included.",
+    "items": [
+      {
+        "id": "wellness",
+        "icon": "shield",
+        "title": "Wellness & Preventive Care",
+        "image": "images/client/service-wellness.jpg",
+        "summary": "Annual exams, tailored vaccinations, puppy and kitten care, heartworm and flea/tick prevention.",
+        "details": [
+          "Core vaccines like Rabies and Distemper, with Lyme, Bordetella, Influenza and Feline Leukemia added only when your pet's lifestyle calls for them",
+          "Annual bloodwork and urinalysis for early detection, the same way we check our own health every few years",
+          "Microchipping, parasite prevention and nutrition guidance",
+          "Pre-adoption counseling for families adding a new pet"
+        ]
+      },
+      {
+        "id": "dermatology",
+        "icon": "leaf",
+        "title": "Veterinary Dermatology",
+        "image": "images/client/service-dermatology.jpg",
+        "summary": "Allergy testing and real relief for environmental, food, parasitic or seasonal skin issues.",
+        "details": [
+          "Allergy testing to identify what your pet is reacting to",
+          "Immunotherapy to help pets build tolerance over time",
+          "Cytopoint injections, non-steroidal options, antihistamines and medicated shampoos",
+          "Limited ingredient and hypoallergenic diets available through our online pharmacy"
+        ]
+      },
+      {
+        "id": "surgery",
+        "icon": "scalpel",
+        "title": "Surgery & Laser Therapy",
+        "image": "images/client/service-surgery.jpg",
+        "summary": "General and soft-tissue surgery, spay and neuter, plus non-invasive Companion Laser Therapy.",
+        "details": [
+          "Routine spay and neuter with careful pain management",
+          "Soft-tissue and general surgical procedures",
+          "Companion Laser Therapy for arthritis, wound healing and inflammation",
+          "Clear pre-op instructions and a follow-up call after every procedure"
+        ]
+      },
+      {
+        "id": "dental",
+        "icon": "tooth",
+        "title": "Dental Cleanings & Oral Health",
+        "image": "images/client/clinic-dog.jpg",
+        "summary": "Surgical dental cleanings every 12 to 24 months, plus tools to keep teeth healthy in between.",
+        "details": [
+          "Full dental cleanings under anesthesia with monitoring",
+          "Guidance on brushing and at-home dental care",
+          "Options for even the pickiest pet",
+          "Early detection of periodontal disease and tooth pain"
+        ]
+      },
+      {
+        "id": "diagnostics",
+        "icon": "microscope",
+        "title": "Diagnostics, X-Rays & Blood Work",
+        "image": "images/client/hero-slider.jpg",
+        "summary": "In-house lab work, digital X-rays and urinalysis so answers come quickly.",
+        "details": [
+          "In-house bloodwork and urinalysis",
+          "Digital X-rays for bones, organs and soft tissue",
+          "Baseline screening for senior pets",
+          "Fast results discussed in plain language"
+        ]
+      },
+      {
+        "id": "pharmacy",
+        "icon": "truck",
+        "title": "Online Pharmacy & Home Delivery",
+        "image": "images/client/home-delivery.jpeg",
+        "summary": "Prescription refills and therapeutic diets delivered straight to your door.",
+        "details": [
+          "Refill prescriptions without a trip across town",
+          "Prescription diets for specific conditions delivered home",
+          "Flea, tick, heartworm and parasite preventives",
+          "Ask us and we will set up the right product for your pet"
+        ]
+      }
+    ]
+  },
+  "new_patients": {
+    "eyebrow": "New patients",
+    "title": "Your first visit, made simple",
+    "text": "No paperwork maze and no guesswork. Here is exactly how a first appointment at Sandpiper works.",
+    "steps": [
+      { "number": "01", "title": "Request a time", "text": "Send the short form below or call the hospital. We will confirm a slot that fits your week." },
+      { "number": "02", "title": "Send previous records", "text": "Ask your old vet to email or fax records ahead of time, or bring them with you. It helps us avoid repeating tests." },
+      { "number": "03", "title": "Meet Dr. Strauss", "text": "A full physical exam, a real conversation about your pet, and a clear plan with no pressure." },
+      { "number": "04", "title": "Leave with a plan", "text": "You get written next steps, prevention timing and an easy way to reach us with follow-up questions." }
+    ],
+    "checklist": [
+      "Previous veterinary records or vaccine history, if you have them",
+      "Any current medications, supplements or prescription diets",
+      "A leash for dogs, and a secure carrier for cats",
+      "Notes on changes you have noticed at home",
+      "A list of your questions, we genuinely want them"
+    ],
+    "note": "Saturday mornings are by appointment and fill quickly. Weekday mornings are usually the calmest time for anxious pets."
+  },
+  "faq": {
+    "eyebrow": "Questions, answered",
+    "title": "Frequently asked questions",
+    "text": "The things pet owners ask us most, in plain language.",
+    "items": [
+      {
+        "q": "How do I schedule an appointment?",
+        "a": "Use the appointment form on this page and it opens a ready-to-send WhatsApp message, or call us directly at (772) 337-0801 during hospital hours. We will confirm the exact time with you before you come in."
+      },
+      {
+        "q": "What should I bring to my first visit?",
+        "a": "Bring any records from your previous veterinarian, including vaccine history and past lab work. Also bring current medications, supplements and the food your pet eats. Dogs should arrive on a leash and cats in a secure carrier."
+      },
+      {
+        "q": "What payment methods do you accept?",
+        "a": "We accept Visa, MasterCard, American Express, checks and cash. We also accept CareCredit, which lets you split larger treatments into manageable payments. Ask the front desk and they will walk you through it."
+      },
+      {
+        "q": "Can I get prescriptions and food delivered?",
+        "a": "Yes. Our online pharmacy delivers prescription refills, parasite preventives and prescription diets directly to your door. Call the hospital or mention it at your visit and we will set it up for you."
+      },
+      {
+        "q": "What should I do after hours or in an emergency?",
+        "a": "We are not an emergency hospital. If your pet is having trouble breathing, bleeding heavily, straining to urinate, or has eaten something toxic, call us first at (772) 337-0801 during hours. After hours, contact the nearest 24-hour emergency veterinary hospital in the Treasure Coast area and go straight there."
+      },
+      {
+        "q": "Do you see new puppies and kittens?",
+        "a": "Absolutely. We handle puppy and kitten exams, vaccine schedules, deworming and nutrition, plus pre-adoption counseling if you are still choosing a pet."
+      }
+    ]
+  },
+  "appointment": {
+    "eyebrow": "Request an appointment",
+    "title": "Tell us about your pet",
+    "text": "Fill this in and we will open WhatsApp with your details ready to send. Prefer to talk? Call (772) 337-0801.",
+    "whatsapp_note": "Sending opens WhatsApp with a pre-filled message. Nothing is booked until our team confirms with you.",
+    "services": [
+      "Wellness & Preventive Care",
+      "Veterinary Dermatology",
+      "Surgery & Laser Therapy",
+      "Dental Cleaning",
+      "Diagnostics / X-Ray / Blood Work",
+      "Pharmacy & Home Delivery",
+      "Something else"
+    ],
+    "times": ["Morning (8 AM – 11 AM)", "Midday (11 AM – 2 PM)", "Afternoon (2 PM – 5 PM)", "Saturday morning"]
+  },
+  "visit": {
+    "eyebrow": "Visit us",
+    "title": "Easy to find, easy to park",
+    "text": "We are on SE Port St. Lucie Blvd with parking right in front of the door.",
+    "hours": [
+      { "day": "Monday – Friday", "time": "8:00 AM – 5:00 PM" },
+      { "day": "Saturday", "time": "8:00 AM – 1:00 PM" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "payments_title": "Payment options",
+    "payments": ["Visa", "MasterCard", "American Express", "Checks", "Cash", "CareCredit"],
+    "payments_note": "CareCredit lets you break larger treatments into monthly payments. Ask us how to apply."
+  },
+  "footer": {
+    "blurb": "A neighborhood veterinary hospital in Port St. Lucie, caring for companion animals with the same attention we would give our own pets.",
+    "quick_links": [
+      { "label": "About Dr. Strauss", "href": "#about" },
+      { "label": "Our services", "href": "#services" },
+      { "label": "New patients", "href": "#new-patients" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "legal": "© 2026 Sandpiper Animal Hospital. All rights reserved."
+  }
+}

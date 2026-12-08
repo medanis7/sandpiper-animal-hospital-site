@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sandpiper-animal-hospital.pages.dev/sitemap.xml

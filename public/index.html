@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandpiper Animal Hospital | Veterinarian in Port St. Lucie, FL</title>
+<meta name="description" content="Sandpiper Animal Hospital in Port St. Lucie, FL. Compassionate wellness care, dermatology, surgery, dental cleanings, diagnostics and home delivery with Dr. Richard Strauss, DVM. Call (772) 337-0801.">
+<meta name="theme-color" content="#123D2B">
+<link rel="canonical" href="https://sandpiper-animal-hospital.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sandpiper Animal Hospital | Port St. Lucie Veterinarian">
+<meta property="og:description" content="We treat your pets as if they were our own. Wellness, dermatology, surgery, dentistry and diagnostics in Port St. Lucie, FL.">
+<meta property="og:image" content="images/client/clinic-exterior.jpg">
+<meta property="og:url" content="https://sandpiper-animal-hospital.pages.dev/">
+<link rel="icon" href="images/client/logo-mark.png">
+<link rel="apple-touch-icon" href="images/client/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VeterinaryCare",
+  "name": "Sandpiper Animal Hospital",
+  "image": "https://sandpiper-animal-hospital.pages.dev/images/client/clinic-exterior.jpg",
+  "url": "https://sandpiper-animal-hospital.pages.dev/",
+  "telephone": "+1-772-337-0801",
+  "email": "info@sandpiperanimalhospital.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1833 SE Port St Lucie Blvd",
+    "addressLocality": "Port St. Lucie",
+    "addressRegion": "FL",
+    "postalCode": "34952",
+    "addressCountry": "US"
+  },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "37" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00" }
+  ]
+}
+</script>
+<style>
+:root{
+  --forest:#123D2B;
+  --forest-deep:#0C2A1E;
+  --leaf:#3E8E41;
+  --leaf-soft:#5BA85C;
+  --clay:#B4703A;
+  --clay-deep:#8E562B;
+  --sand:#F6F1E7;
+  --sand-deep:#EDE5D6;
+  --paper:#FFFDF8;
+  --ink:#1E2A24;
+  --muted:#5C6B62;
+  --line:rgba(18,61,43,.13);
+  --shadow-sm:0 2px 8px rgba(18,61,43,.06);
+  --shadow-md:0 14px 36px -14px rgba(18,61,43,.28);
+  --shadow-lg:0 32px 70px -30px rgba(12,42,30,.42);
+  --radius:18px;
+  --max:1180px;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --serif:"Fraunces","Georgia",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--sand);color:var(--ink);
+  font-family:var(--sans);font-size:17px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0;letter-spacing:-.015em;color:var(--forest)}
+p{margin:0}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.section{padding:96px 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--clay-deep);margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--clay);border-radius:2px}
+h1{font-size:clamp(2.5rem,5.4vw,4.3rem)}
+h2{font-size:clamp(2rem,3.6vw,3.05rem)}
+h3{font-size:1.32rem}
+.lead{font-size:clamp(1.02rem,1.3vw,1.16rem);color:var(--muted);max-width:60ch}
+.center{text-align:center}
+.center .eyebrow{justify-content:center}
+.center .lead{margin-left:auto;margin-right:auto}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:15px 26px;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  border:1.5px solid transparent;white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--forest);color:#fff;box-shadow:0 12px 26px -12px rgba(18,61,43,.7)}
+.btn-primary:hover{background:var(--forest-deep);box-shadow:0 18px 34px -14px rgba(18,61,43,.75)}
+.btn-ghost{background:transparent;color:var(--forest);border-color:rgba(18,61,43,.28)}
+.btn-ghost:hover{background:rgba(18,61,43,.06);border-color:var(--forest)}
+.btn-light{background:#fff;color:var(--forest)}
+.btn-clay{background:var(--clay);color:#fff;box-shadow:0 12px 26px -12px rgba(142,86,43,.8)}
+.btn-clay:hover{background:var(--clay-deep)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* Header */
+.topbar{background:var(--forest-deep);color:#DCE9DF;font-size:.78rem;letter-spacing:.01em}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:42px}
+.topbar-items{display:flex;gap:26px;align-items:center}
+.topbar-item{display:flex;align-items:center;gap:8px;opacity:.9}
+.topbar-item svg{width:14px;height:14px;opacity:.7}
+.topbar-phone{display:flex;align-items:center;gap:7px;font-weight:600;color:#fff}
+.topbar-phone svg{width:14px;height:14px}
+.topbar-phone:hover{color:#BFE3C4}
+@media(max-width:820px){.topbar-item:last-child{display:none}.topbar .wrap{justify-content:center;gap:14px}}
+
+header.site{position:sticky;top:0;z-index:60;background:rgba(246,241,231,.9);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s,background .25s}
+header.site.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 24px -18px rgba(18,61,43,.5);background:rgba(255,253,248,.96)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:78px}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand img{height:52px;width:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-name{font-family:var(--serif);font-size:1.06rem;font-weight:600;color:var(--forest);letter-spacing:-.01em}
+.brand-sub{font-size:.63rem;letter-spacing:.19em;text-transform:uppercase;color:var(--clay-deep);font-weight:600;margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{padding:9px 14px;border-radius:999px;font-size:.9rem;font-weight:500;color:#33473C;transition:background .18s,color .18s}
+.nav-links a:hover{background:rgba(18,61,43,.07);color:var(--forest)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.nav-actions .btn{padding:12px 20px;font-size:.86rem}
+.nav-call{display:flex;align-items:center;gap:7px;font-weight:600;font-size:.87rem;color:var(--forest)}
+.nav-call svg{width:16px;height:16px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;align-items:center;justify-content:center;border:1px solid var(--line);color:var(--forest)}
+.burger span{display:block;width:19px;height:2px;background:currentColor;position:relative;border-radius:2px}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:19px;height:2px;background:currentColor;border-radius:2px;transition:transform .2s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.mobile-menu{display:none;position:fixed;inset:78px 0 auto 0;background:var(--paper);border-bottom:1px solid var(--line);padding:16px 24px 26px;z-index:59;box-shadow:var(--shadow-md)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:14px 6px;border-bottom:1px solid var(--line);font-weight:600;color:var(--forest)}
+.mobile-menu .btn{width:100%;margin-top:18px}
+@media(max-width:1020px){
+  .nav-links{display:none}
+  .nav-call{display:none}
+  .burger{display:inline-flex}
+  .nav-actions .btn{display:none}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 84px}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% 30% 55%;height:520px;
+  background:radial-gradient(circle at 50% 50%,rgba(62,142,65,.16),transparent 66%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.15rem,4.4vw,3.7rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+.hero h1 em{font-style:italic;color:var(--clay-deep)}
+.hero-line{display:block}
+.hero .lead{margin-top:22px;max-width:47ch}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-badges{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:34px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.hero-badge strong{display:block;font-family:var(--serif);font-size:1.5rem;color:var(--forest);line-height:1}
+.hero-badge span{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:600}
+.hero-media{position:relative}
+.hero-photo{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow-lg);aspect-ratio:5/5.4;background:var(--sand-deep);
+}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:54% center}
+.hero-logo-badge{
+  position:absolute;left:-22px;bottom:32px;background:#fff;border-radius:20px;padding:16px 20px;
+  box-shadow:var(--shadow-md);display:flex;align-items:center;gap:14px;max-width:300px;
+}
+.hero-logo-badge img{height:46px;width:auto;flex:none}
+.hero-logo-badge .stars{display:flex;gap:2px;color:#E0A93B;margin-bottom:3px}
+.hero-logo-badge .stars svg{width:12px;height:12px}
+.hero-logo-badge p{font-size:.76rem;line-height:1.4;color:var(--muted)}
+.hero-logo-badge strong{display:block;font-size:.85rem;color:var(--forest)}
+.hero-quote{
+  position:absolute;right:-16px;top:-26px;background:var(--forest);color:#EAF3EC;
+  border-radius:16px;padding:18px 20px;max-width:258px;font-family:var(--serif);font-size:.94rem;
+  font-style:italic;line-height:1.4;box-shadow:var(--shadow-md);
+}
+.hero-quote::after{content:"”";font-size:3rem;position:absolute;right:16px;bottom:-14px;color:rgba(255,255,255,.18);font-family:var(--serif)}
+@media(max-width:940px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-media{max-width:560px;margin:0 auto;width:100%}
+  .hero-photo{aspect-ratio:5/5}
+  .hero-logo-badge{left:14px;bottom:16px;right:14px;max-width:none}
+  .hero-quote{right:10px;top:-18px;max-width:230px;font-size:.86rem;padding:14px 16px}
+  .hero-badges{gap:26px}
+}
+
+/* Marquee strip */
+.strip{background:var(--forest);color:#E7F0E9;padding:16px 0;overflow:hidden}
+.strip-track{display:flex;gap:44px;width:max-content;animation:scroll 34s linear infinite}
+.strip-track span{display:flex;align-items:center;gap:44px;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;white-space:nowrap;opacity:.9}
+.strip-track span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--leaf-soft);display:block;flex:none}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip-track{animation:none}}
+
+/* About */
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center}
+.about-media{position:relative}
+.about-photo{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:4/4.1}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.about-caption{position:absolute;left:18px;right:18px;bottom:-18px;background:#fff;border-radius:14px;padding:14px 18px;font-size:.8rem;color:var(--muted);box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:10px}
+.about-caption svg{width:18px;height:18px;color:var(--leaf);flex:none}
+.about-body p{color:var(--muted);margin-top:18px}
+.about-body p:first-of-type{color:#33473C}
+.pillars{display:grid;gap:18px;margin-top:36px}
+.pillar{display:flex;gap:14px;align-items:flex-start}
+.pillar-icon{width:42px;height:42px;border-radius:12px;background:rgba(62,142,65,.12);display:flex;align-items:center;justify-content:center;flex:none;color:var(--leaf)}
+.pillar-icon svg{width:20px;height:20px}
+.pillar h4{font-family:var(--sans);font-size:.94rem;font-weight:700;color:var(--forest);margin:0 0 3px;letter-spacing:0}
+.pillar p{font-size:.9rem;color:var(--muted);line-height:1.55}
+@media(max-width:940px){.about-grid{grid-template-columns:1fr;gap:56px}}
+
+/* Team */
+.team{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:64px}
+.team-card{background:var(--sand);border-radius:18px;overflow:hidden;display:flex;align-items:stretch;border:1px solid var(--line)}
+.team-card img{width:42%;object-fit:cover;min-height:200px}
+.team-info{padding:22px 24px;display:flex;flex-direction:column;justify-content:center}
+.team-info h4{font-family:var(--serif);font-size:1.14rem;font-weight:600;color:var(--forest);margin:0}
+.team-role{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--clay-deep);margin:6px 0 10px}
+.team-info p{font-size:.86rem;color:var(--muted);line-height:1.55}
+@media(max-width:760px){
+  .team{grid-template-columns:1fr}
+  .team-card{flex-direction:column}
+  .team-card img{width:100%;height:220px;min-height:0;object-position:center 30%}
+  .team-info{padding:18px 20px 22px}
+  .hero-badges{gap:16px}
+  .hero-badge span{font-size:.62rem;letter-spacing:.06em}
+}
+
+/* Services */
+.services{background:var(--sand)}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px;flex-wrap:wrap}
+.section-head .lead{margin-top:14px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:var(--paper);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:rgba(18,61,43,.2)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--sand-deep)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.045)}
+.card-icon{
+  position:absolute;left:16px;bottom:-20px;width:46px;height:46px;border-radius:13px;
+  background:#fff;box-shadow:var(--shadow-sm);display:flex;align-items:center;justify-content:center;color:var(--leaf);
+}
+.card-icon svg{width:22px;height:22px}
+.card-body{padding:32px 24px 22px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.16rem;margin-bottom:8px}
+.card-body p{font-size:.9rem;color:var(--muted);line-height:1.55}
+.card-toggle{margin-top:18px;display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;color:var(--clay-deep);letter-spacing:.02em;align-self:flex-start}
+.card-toggle svg{width:14px;height:14px;transition:transform .25s}
+.card.open .card-toggle svg{transform:rotate(180deg)}
+.card-details{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.card.open .card-details{grid-template-rows:1fr}
+.card-details>div{overflow:hidden}
+.card-details ul{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px dashed var(--line);display:grid;gap:9px}
+.card-details li{position:relative;padding-left:20px;font-size:.84rem;color:#43544A;line-height:1.5}
+.card-details li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--leaf);opacity:.7}
+@media(max-width:1000px){.services-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.services-grid{grid-template-columns:1fr}}
+
+/* New patients */
+.newp{background:var(--forest);color:#E9F1EA;position:relative;overflow:hidden}
+.newp::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(91,168,92,.22),transparent 70%)}
+.newp h2,.newp h3{color:#fff}
+.newp .eyebrow{color:#BFE3C4}
+.newp .eyebrow::before{background:var(--leaf-soft)}
+.newp .lead{color:rgba(233,241,234,.72)}
+.newp-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start;position:relative}
+.steps{display:grid;gap:2px;margin-top:40px}
+.step{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:24px 0;border-top:1px solid rgba(255,255,255,.12)}
+.step:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
+.step-num{font-family:var(--serif);font-size:1.6rem;color:var(--leaf-soft);line-height:1}
+.step h4{font-size:1.06rem;font-weight:600;margin:0 0 5px;color:#fff}
+.step p{font-size:.9rem;color:rgba(233,241,234,.72);line-height:1.55}
+.checklist{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:30px 28px;position:sticky;top:110px}
+.checklist h3{font-size:1.22rem;margin-bottom:6px}
+.checklist p.sub{font-size:.84rem;color:rgba(233,241,234,.6);margin-bottom:18px}
+.checklist ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.checklist li{display:flex;gap:11px;font-size:.88rem;line-height:1.5;color:rgba(233,241,234,.85)}
+.checklist li svg{width:16px;height:16px;color:var(--leaf-soft);flex:none;margin-top:.35em}
+.checklist .note{margin-top:20px;font-size:.8rem;color:rgba(233,241,234,.55);line-height:1.5;border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
+@media(max-width:940px){.newp-grid{grid-template-columns:1fr;gap:44px}.checklist{position:static}}
+
+/* FAQ */
+.faq{background:var(--paper)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.faq-list{display:grid;gap:0;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding:24px 4px;text-align:left;font-size:1.02rem;font-weight:600;color:var(--forest);line-height:1.4;transition:color .18s}
+.faq-q:hover{color:var(--clay-deep)}
+.faq-q .plus{width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(18,61,43,.25);display:flex;align-items:center;justify-content:center;flex:none;transition:background .2s,border-color .2s,transform .3s}
+.faq-q .plus::before,.faq-q .plus::after{content:"";position:absolute;background:var(--forest);border-radius:2px;transition:transform .25s,background .2s}
+.faq-q .plus{position:relative}
+.faq-q .plus::before{width:11px;height:1.5px}
+.faq-q .plus::after{width:1.5px;height:11px}
+.faq-item.open .faq-q .plus{background:var(--forest);border-color:var(--forest);transform:rotate(90deg)}
+.faq-item.open .faq-q .plus::before,.faq-item.open .faq-q .plus::after{background:#fff}
+.faq-item.open .faq-q .plus::after{transform:scaleY(0)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 60px 26px 4px;font-size:.93rem;color:var(--muted);line-height:1.68}
+@media(max-width:900px){.faq-grid{grid-template-columns:1fr;gap:36px}}
+
+/* Appointment */
+.appt{background:var(--sand-deep);position:relative;overflow:hidden}
+.appt-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.appt-info .contact-list{display:grid;gap:2px;margin-top:32px}
+.contact-row{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
+.contact-row:last-child{border-bottom:1px solid var(--line)}
+.contact-row .ic{width:38px;height:38px;border-radius:11px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none;color:var(--leaf);box-shadow:var(--shadow-sm)}
+.contact-row .ic svg{width:18px;height:18px}
+.contact-row .lbl{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--clay-deep)}
+.contact-row .val{font-weight:600;color:var(--forest);font-size:.96rem;margin-top:2px;line-height:1.4}
+.contact-row .sub{font-size:.8rem;color:var(--muted);margin-top:2px}
+.form-card{background:var(--paper);border-radius:24px;padding:36px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.7)}
+.form-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:6px}
+.form-head h3{font-size:1.4rem}
+.form-badge{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--leaf);background:rgba(62,142,65,.12);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.form-sub{font-size:.86rem;color:var(--muted);margin-bottom:26px;line-height:1.55}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#3C4F44;margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;padding:12px 14px;border-radius:11px;border:1.5px solid rgba(18,61,43,.17);
+  background:#fff;font-family:inherit;font-size:.93rem;color:var(--ink);transition:border-color .18s,box-shadow .18s;
+  appearance:none;
+}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23123D2B' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--leaf);box-shadow:0 0 0 3px rgba(62,142,65,.14)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--sand);padding:5px;border-radius:12px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:block;text-align:center;padding:10px;border-radius:9px;font-size:.84rem;font-weight:600;cursor:pointer;color:var(--muted);margin:0;text-transform:none;letter-spacing:0;transition:background .18s,color .18s,box-shadow .18s}
+.seg input:checked+label{background:#fff;color:var(--forest);box-shadow:var(--shadow-sm)}
+.form-actions{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.form-actions .btn{width:100%;padding:16px}
+.form-actions .btn svg{width:19px;height:19px}
+.form-note{font-size:.74rem;color:var(--muted);text-align:center;line-height:1.5}
+.form-error{display:none;font-size:.8rem;color:#A33A2B;background:#FBEDE9;border-radius:9px;padding:9px 12px;margin-bottom:12px;line-height:1.4}
+.form-error.show{display:block}
+.form-success{display:none;text-align:center;padding:26px 8px}
+.form-success.show{display:block}
+.form-success .tick{width:56px;height:56px;border-radius:50%;background:rgba(62,142,65,.14);color:var(--leaf);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.form-success .tick svg{width:26px;height:26px}
+.form-success h4{font-family:var(--serif);font-size:1.3rem;color:var(--forest);margin-bottom:8px}
+.form-success p{font-size:.88rem;color:var(--muted);line-height:1.6}
+.form-success a{color:var(--clay-deep);font-weight:600;text-decoration:underline}
+@media(max-width:940px){.appt-grid{grid-template-columns:1fr;gap:40px}.form-card{padding:26px}}
+
+/* Visit */
+.visit{background:var(--paper)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.hours-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--sand)}
+.hours-row{display:flex;justify-content:space-between;gap:20px;padding:15px 22px;font-size:.93rem;border-bottom:1px solid var(--line)}
+.hours-row:last-child{border-bottom:0}
+.hours-row span:first-child{color:#3C4F44;font-weight:500}
+.hours-row span:last-child{font-weight:600;color:var(--forest)}
+.hours-row.closed span:last-child{color:#9B5B4E}
+.pay{margin-top:26px}
+.pay h4{font-family:var(--sans);font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--clay-deep);margin:0 0 12px}
+.pay-tags{display:flex;flex-wrap:wrap;gap:8px}
+.pay-tag{background:var(--sand);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.8rem;font-weight:600;color:#3C4F44}
+.pay-tag.credit{background:rgba(62,142,65,.1);border-color:rgba(62,142,65,.3);color:var(--forest)}
+.pay p{font-size:.82rem;color:var(--muted);margin-top:12px;line-height:1.55;max-width:44ch}
+.map-frame{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-md);border:1px solid var(--line);height:100%;min-height:420px;background:var(--sand-deep)}
+.map-frame iframe{width:100%;height:100%;min-height:420px;border:0;display:block;filter:saturate(.92)}
+.map-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px;flex-wrap:wrap}
+.map-addr{font-size:.86rem;color:var(--muted);display:flex;align-items:flex-start;gap:8px;max-width:34ch;line-height:1.45}
+.map-addr svg{width:16px;height:16px;color:var(--leaf);flex:none;margin-top:.2em}
+.map-link{font-size:.82rem;font-weight:700;color:var(--clay-deep);display:inline-flex;align-items:center;gap:5px}
+.map-link svg{width:13px;height:13px}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr;gap:40px}.map-frame,.map-frame iframe{min-height:340px}}
+
+/* CTA band */
+.ctaband{background:linear-gradient(135deg,var(--clay-deep),var(--clay));color:#fff;padding:64px 0}
+.ctaband .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.ctaband h2{color:#fff;font-size:clamp(1.7rem,3vw,2.4rem);max-width:20ch}
+.ctaband p{color:rgba(255,255,255,.8);font-size:.95rem;margin-top:8px;max-width:48ch}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* Footer */
+footer.site{background:var(--forest-deep);color:rgba(233,241,234,.68);padding:64px 0 28px;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:48px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.11)}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.foot-brand img{height:52px;width:auto}
+.foot-brand .brand-name{color:#fff}
+.foot-brand .brand-sub{color:#9FC9A5}
+footer.site h4{font-family:var(--sans);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#9FC9A5;margin:0 0 16px}
+.foot-links{display:grid;gap:10px}
+.foot-links a:hover{color:#fff}
+.foot-contact{display:grid;gap:12px}
+.foot-contact a,.foot-contact span{display:flex;gap:9px;align-items:flex-start;line-height:1.45}
+.foot-contact svg{width:15px;height:15px;flex:none;margin-top:.25em;color:#9FC9A5}
+.foot-contact a:hover{color:#fff}
+.foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:26px;font-size:.76rem;flex-wrap:wrap}
+.foot-bottom a:hover{color:#fff}
+.foot-note{font-size:.74rem;color:rgba(233,241,234,.42);margin-top:6px;max-width:56ch;line-height:1.5}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;gap:34px}.foot-brand-col{grid-column:1/-1}}
+
+/* Mobile action bar */
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,253,248,.96);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));gap:9px}
+.mbar .btn{flex:1;padding:13px 10px;font-size:.84rem}
+@media(max-width:700px){
+  .topbar .wrap{justify-content:space-between;gap:10px;min-height:38px}
+  .topbar-item:first-child{display:none}
+  .topbar-items{flex:1}
+  .topbar-item{font-size:.7rem;line-height:1.25}
+  .topbar-phone{font-size:.72rem;white-space:nowrap}
+  .mbar{display:flex}
+  body{padding-bottom:74px}
+  .section{padding:72px 0}
+  .brand img{height:40px}
+  .brand-sub{letter-spacing:.13em;font-size:.56rem}
+  .hero{padding:48px 0 64px}
+  .hero-logo-badge{display:none}
+  .form-card{padding:22px}
+  .field-row{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+  .brand-text{display:none}
+  .nav{min-height:68px}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;color:#5C6B62;font-family:Inter,sans-serif;font-size:.9rem">Loading Sandpiper Animal Hospital…</div>
+</div>
+
+<script>
+(function(){
+  const SVG = {
+    phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></svg>',
+    pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+    clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>',
+    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M3 7l9 6 9-6"/></svg>',
+    arrow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>',
+    wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.2 2.4.9 2.9.8 3.4.7.5 0 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>',
+    heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1l1.7 1.7L12 21.7l7.1-7.3 1.7-1.7a5 5 0 0 0 0-7.1z"/></svg>',
+    shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5.5L12 2 4 5.5V12c0 6.5 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>',
+    sparkle:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/></svg>',
+    leaf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 5-9 16-9 0 11-4 16-9 16z"/><path d="M4 21c2-6 6-9 12-11"/></svg>',
+    scalpel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-8.5 8.5a4 4 0 0 1-2.5 1.1L4 20l.4-5a4 4 0 0 1 1.1-2.5L14 4z"/><path d="M12 6l6 6"/></svg>',
+    tooth:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2 0-3 1-5 1S4 3 4 6.5 5.5 12 6 15s.5 6 2 6 1.5-4 4-4 2.5 4 4 4 1.5-3 2-6 2-5 2-8.5S19 4 17 4s-3-1-5-1z"/></svg>',
+    microscope:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20h12"/><path d="M9 20a5 5 0 0 0 4.5-7.5"/><path d="M12.5 12.5L8 8l2-2 4.5 4.5z"/><path d="M10 6l2-2 2 2-2 2z"/><path d="M15 20a7 7 0 0 0 3-5.7"/></svg>',
+    truck:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v11H2z"/><path d="M13 9h4l4 4v4h-8z"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>',
+    check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6"/></svg>',
+    star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.7 1.2 6.6-5.9-3.2-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9L12 2.5z"/></svg>',
+    ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>',
+    quote:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7H5a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h2v1a3 3 0 0 1-3 3"/><path d="M20 7h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h2v1a3 3 0 0 1-3 3"/></svg>'
+  };
+
+  const esc = (s='') => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+  function init(data){
+    const s = data.site;
+    const waBase = 'https://wa.me/' + s.whatsapp;
+    const app = document.getElementById('app');
+
+    app.innerHTML = `
+    <div class="topbar">
+      <div class="wrap">
+        <div class="topbar-items">
+          ${data.topbar.items.map(i=>`<a class="topbar-item" href="${esc(i.link)}">${SVG[i.icon]||''}<span>${esc(i.text)}</span></a>`).join('')}
+        </div>
+        <a class="topbar-phone" href="tel:${esc(s.phone_link)}">${SVG.phone}${esc(s.phone_display)}</a>
+      </div>
+    </div>
+
+    <header class="site" id="siteHeader">
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="${esc(s.name)} home">
+          <img src="${esc(s.logo)}" alt="${esc(s.name)} logo">
+          <span class="brand-text">
+            <span class="brand-name">Sandpiper</span>
+            <span class="brand-sub">Animal Hospital</span>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          ${data.nav.map(n=>`<a href="${esc(n.href)}">${esc(n.label)}</a>`).join('')}
+        </nav>
+        <div class="nav-actions">
+          <a class="nav-call" href="tel:${esc(s.phone_link)}">${SVG.phone}${esc(s.phone_display)}</a>
+          <a class="btn btn-primary" href="#appointment">Request Appointment</a>
+          <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      ${data.nav.map(n=>`<a href="${esc(n.href)}">${esc(n.label)}</a>`).join('')}
+      <a href="tel:${esc(s.phone_link)}">Call ${esc(s.phone_display)}</a>
+      <a class="btn btn-primary" href="#appointment">Request an Appointment</a>
+    </div>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">${esc(data.hero.eyebrow)}</span>
+            <h1>${esc(data.hero.title.split(' as if ')[0])}<span class="hero-line">as if ${esc(data.hero.title.split(' as if ')[1]||'').replace('our own','<em>our own</em>')}</span></h1>
+            <p class="lead">${esc(data.hero.text)}</p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="${esc(data.hero.primary_cta.href)}">${esc(data.hero.primary_cta.label)} ${SVG.arrow}</a>
+              <a class="btn btn-ghost" href="${esc(data.hero.secondary_cta.href)}">${SVG.phone}${esc(data.hero.secondary_cta.label)}</a>
+            </div>
+            <div class="hero-badges">
+              ${data.hero.badges.map(b=>`<div class="hero-badge"><strong>${esc(b.value)}</strong><span>${esc(b.label)}</span></div>`).join('')}
+            </div>
+          </div>
+          <div class="hero-media">
+            <div class="hero-photo">
+              <img src="${esc(data.hero.image)}" alt="${esc(data.hero.image_alt)}" fetchpriority="high">
+            </div>
+            <div class="hero-quote">${esc(data.hero.quote)}</div>
+            <div class="hero-logo-badge">
+              <img src="${esc(s.logo)}" alt="">
+              <div>
+                <div class="stars">${SVG.star}${SVG.star}${SVG.star}${SVG.star}${SVG.star}</div>
+                <p><strong>${esc(s.rating)} stars from ${esc(s.review_count)} reviews</strong>Port St. Lucie pet owners</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="strip" aria-hidden="true">
+        <div class="strip-track">
+          ${[0,1].map(()=>`<span>${data.marquee.map(m=>esc(m)).join('</span><span>')}</span>`).join('')}
+        </div>
+      </div>
+
+      <section class="section about" id="about">
+        <div class="wrap">
+          <div class="about-grid">
+            <div class="about-media">
+              <div class="about-photo"><img src="${esc(data.about.image)}" alt="${esc(data.about.image_alt)}"></div>
+              <div class="about-caption">${SVG.star}<span>${esc(data.about.image_caption)}</span></div>
+            </div>
+            <div class="about-body">
+              <span class="eyebrow">${esc(data.about.eyebrow)}</span>
+              <h2>${esc(data.about.title)}</h2>
+              ${data.about.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}
+              <div class="pillars">
+                ${data.about.pillars.map(p=>`<div class="pillar"><div class="pillar-icon">${SVG[p.icon]||''}</div><div><h4>${esc(p.title)}</h4><p>${esc(p.text)}</p></div></div>`).join('')}
+              </div>
+            </div>
+          </div>
+          <div class="team">
+            ${data.about.team.map(t=>`<div class="team-card"><img src="${esc(t.image)}" alt="${esc(t.name)}"><div class="team-info"><h4>${esc(t.name)}</h4><div class="team-role">${esc(t.role)}</div><p>${esc(t.bio)}</p></div></div>`).join('')}
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">${esc(data.services.eyebrow)}</span>
+              <h2>${esc(data.services.title)}</h2>
+              <p class="lead">${esc(data.services.text)}</p>
+            </div>
+            <a class="btn btn-ghost" href="#appointment">Book a visit ${SVG.arrow}</a>
+          </div>
+          <div class="services-grid">
+            ${data.services.items.map((it,i)=>`
+              <article class="card" data-card>
+                <div class="card-media"><img src="${esc(it.image)}" alt="${esc(it.title)}" loading="lazy"><div class="card-icon">${SVG[it.icon]||''}</div></div>
+                <div class="card-body">
+                  <h3>${esc(it.title)}</h3>
+                  <p>${esc(it.summary)}</p>
+                  <div class="card-details"><div><ul>${it.details.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></div></div>
+                  <button class="card-toggle" data-card-toggle aria-expanded="false" aria-controls="svc-${i}">What is included ${SVG.chev}</button>
+                </div>
+              </article>`).join('')}
+          </div>
+        </div>
+      </section>
+
+      <section class="section newp" id="new-patients">
+        <div class="wrap newp-grid">
+          <div>
+            <span class="eyebrow">${esc(data.new_patients.eyebrow)}</span>
+            <h2>${esc(data.new_patients.title)}</h2>
+            <p class="lead">${esc(data.new_patients.text)}</p>
+            <div class="steps">
+              ${data.new_patients.steps.map(st=>`<div class="step"><div class="step-num">${esc(st.number)}</div><div><h4>${esc(st.title)}</h4><p>${esc(st.text)}</p></div></div>`).join('')}
+            </div>
+          </div>
+          <aside class="checklist">
+            <h3>What to bring</h3>
+            <p class="sub">A short list so your first visit goes smoothly.</p>
+            <ul>
+              ${data.new_patients.checklist.map(c=>`<li>${SVG.check}<span>${esc(c)}</span></li>`).join('')}
+            </ul>
+            <p class="note">${esc(data.new_patients.note)}</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="wrap faq-grid">
+          <div>
+            <span class="eyebrow">${esc(data.faq.eyebrow)}</span>
+            <h2>${esc(data.faq.title)}</h2>
+            <p class="lead" style="margin-top:14px">${esc(data.faq.text)}</p>
+            <a class="btn btn-ghost" style="margin-top:24px" href="tel:${esc(s.phone_link)}">${SVG.phone}Still have a question?</a>
+          </div>
+          <div class="faq-list">
+            ${data.faq.items.map((f,i)=>`
+              <div class="faq-item" data-faq>
+                <button class="faq-q" aria-expanded="false" aria-controls="faq-a-${i}"><span>${esc(f.q)}</span><span class="plus" aria-hidden="true"></span></button>
+                <div class="faq-a" id="faq-a-${i}"><div><p>${esc(f.a)}</p></div></div>
+              </div>`).join('')}
+          </div>
+        </div>
+      </section>
+
+      <section class="section appt" id="appointment">
+        <div class="wrap appt-grid">
+          <div class="appt-info">
+            <span class="eyebrow">${esc(data.appointment.eyebrow)}</span>
+            <h2>${esc(data.appointment.title)}</h2>
+            <p class="lead" style="margin-top:14px">${esc(data.appointment.text)}</p>
+            <div class="contact-list">
+              <a class="contact-row" href="tel:${esc(s.phone_link)}">
+                <div class="ic">${SVG.phone}</div>
+                <div><div class="lbl">Call the hospital</div><div class="val">${esc(s.phone_display)}</div><div class="sub">Fastest way to reach us during open hours</div></div>
+              </a>
+              <a class="contact-row" href="mailto:${esc(s.email)}">
+                <div class="ic">${SVG.mail}</div>
+                <div><div class="lbl">Email</div><div class="val">${esc(s.email)}</div><div class="sub">Good for records, forms and general questions</div></div>
+              </a>
+              <a class="contact-row" href="${esc(s.maps_link)}" target="_blank" rel="noopener">
+                <div class="ic">${SVG.pin}</div>
+                <div><div class="lbl">Visit</div><div class="val">${esc(s.address)}</div><div class="sub">Parking directly in front of the entrance</div></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <div class="form-head">
+              <h3>Appointment request</h3>
+              <span class="form-badge">No account needed</span>
+            </div>
+            <p class="form-sub">${esc(data.appointment.whatsapp_note)}</p>
+            <form id="apptForm" novalidate>
+              <div class="form-error" id="formError" role="alert"></div>
+              <div class="field-row">
+                <div class="field"><label for="owner">Your name</label><input id="owner" name="owner" type="text" placeholder="First and last name" autocomplete="name" required></div>
+                <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(772) 000-0000" autocomplete="tel" required></div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label for="petName">Pet name</label><input id="petName" name="petName" type="text" placeholder="e.g. Biscuit" required></div>
+                <div class="field"><label for="petType">Pet type</label>
+                  <select id="petType" name="petType" required>
+                    <option value="">Select</option>
+                    <option>Dog</option><option>Cat</option><option>Puppy</option><option>Kitten</option><option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field"><label for="service">Service needed</label>
+                <select id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  ${data.appointment.services.map(x=>`<option>${esc(x)}</option>`).join('')}
+                </select>
+              </div>
+              <div class="field"><label>Patient type</label>
+                <div class="seg">
+                  <input type="radio" name="patient" id="newp" value="New patient" checked><label for="newp">New patient</label>
+                  <input type="radio" name="patient" id="ret" value="Returning patient"><label for="ret">Returning patient</label>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label for="day">Preferred day</label><input id="day" name="day" type="date" required></div>
+                <div class="field"><label for="time">Preferred time</label>
+                  <select id="time" name="time" required>
+                    <option value="">Select</option>
+                    ${data.appointment.times.map(x=>`<option>${esc(x)}</option>`).join('')}
+                  </select>
+                </div>
+              </div>
+              <div class="field"><label for="notes">Anything we should know? <span style="text-transform:none;letter-spacing:0;font-weight:500;color:#7C8B82">(optional)</span></label><textarea id="notes" name="notes" rows="2" placeholder="Symptoms, fears, or a question for the doctor"></textarea></div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">${SVG.wa}Send request on WhatsApp</button>
+                <a class="btn btn-ghost" href="tel:${esc(s.phone_link)}">${SVG.phone}Or call ${esc(s.phone_display)}</a>
+                <span class="form-note">By sending you agree to be contacted about this request.</span>
+              </div>
+            </form>
+            <div class="form-success" id="formSuccess">
+              <div class="tick">${SVG.check}</div>
+              <h4>WhatsApp is opening</h4>
+              <p>Finish sending the message and our team will confirm your appointment. If WhatsApp did not open, <a href="${waBase}" target="_blank" rel="noopener">tap here</a> or call <a href="tel:${esc(s.phone_link)}">${esc(s.phone_display)}</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section visit" id="visit">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">${esc(data.visit.eyebrow)}</span>
+              <h2>${esc(data.visit.title)}</h2>
+              <p class="lead">${esc(data.visit.text)}</p>
+            </div>
+          </div>
+          <div class="visit-grid">
+            <div>
+              <div class="hours-card">
+                ${data.visit.hours.map(h=>`<div class="hours-row ${h.time==='Closed'?'closed':''}"><span>${esc(h.day)}</span><span>${esc(h.time)}</span></div>`).join('')}
+              </div>
+              <div class="pay">
+                <h4>${esc(data.visit.payments_title)}</h4>
+                <div class="pay-tags">
+                  ${data.visit.payments.map(p=>`<span class="pay-tag ${p==='CareCredit'?'credit':''}">${esc(p)}</span>`).join('')}
+                </div>
+                <p>${esc(data.visit.payments_note)}</p>
+              </div>
+            </div>
+            <div>
+              <div class="map-frame">
+                <iframe title="Map to Sandpiper Animal Hospital" src="${esc(s.maps_embed)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              </div>
+              <div class="map-meta">
+                <div class="map-addr">${SVG.pin}<span>${esc(s.address)}</span></div>
+                <a class="map-link" href="${esc(s.maps_link)}" target="_blank" rel="noopener">Open in Google Maps ${SVG.ext}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ctaband">
+        <div class="wrap">
+          <div>
+            <h2>Your pet deserves a calm, familiar visit.</h2>
+            <p>Send a request in under a minute, or call and speak with the front desk directly.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="#appointment">Request Appointment ${SVG.arrow}</a>
+            <a class="btn" style="border-color:rgba(255,255,255,.45);color:#fff" href="tel:${esc(s.phone_link)}">${SVG.phone}${esc(s.phone_display)}</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand-col">
+            <div class="foot-brand">
+              <img src="${esc(s.logo)}" alt="">
+              <span><span class="brand-name">Sandpiper</span><span class="brand-sub">Animal Hospital</span></span>
+            </div>
+            <p style="max-width:38ch;line-height:1.6">${esc(data.footer.blurb)}</p>
+            <p class="foot-note">${esc(data.hero.quote)}</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <div class="foot-links">
+              ${data.footer.quick_links.map(l=>`<a href="${esc(l.href)}">${esc(l.label)}</a>`).join('')}
+              <a href="#appointment">Request an appointment</a>
+            </div>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <div class="foot-contact">
+              <a href="tel:${esc(s.phone_link)}">${SVG.phone}<span>${esc(s.phone_display)}</span></a>
+              <a href="mailto:${esc(s.email)}">${SVG.mail}<span>${esc(s.email)}</span></a>
+              <a href="${esc(s.maps_link)}" target="_blank" rel="noopener">${SVG.pin}<span>${esc(s.address)}</span></a>
+              <span>${SVG.clock}<span>Mon–Fri 8–5 · Sat 8–1 · Sun closed</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>${esc(data.footer.legal)}</span>
+          <span>${esc(s.city)} · <a href="tel:${esc(s.phone_link)}">${esc(s.phone_display)}</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="mbar">
+      <a class="btn btn-ghost" href="tel:${esc(s.phone_link)}">${SVG.phone}Call</a>
+      <a class="btn btn-primary" href="#appointment">${SVG.wa}Book a visit</a>
+    </div>`;
+
+    /* Header scroll state */
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
+    onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+    /* Mobile menu */
+    const burger = document.getElementById('burger');
+    const menu = document.getElementById('mobileMenu');
+    const closeMenu = () => { menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); };
+    burger.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', e => { if(e.key === 'Escape') closeMenu(); });
+
+    /* Service cards */
+    document.querySelectorAll('[data-card]').forEach(card => {
+      const btn = card.querySelector('[data-card-toggle]');
+      btn.addEventListener('click', () => {
+        const open = card.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
+        btn.firstChild.textContent = open ? 'Show less ' : 'What is included ';
+      });
+    });
+
+    /* FAQ accordion */
+    document.querySelectorAll('[data-faq]').forEach(item => {
+      const btn = item.querySelector('.faq-q');
+      btn.addEventListener('click', () => {
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('[data-faq]').forEach(other => {
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        });
+        if(!isOpen){
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded','true');
+        }
+      });
+    });
+
+    /* Appointment form -> WhatsApp */
+    const form = document.getElementById('apptForm');
+    const err = document.getElementById('formError');
+    const success = document.getElementById('formSuccess');
+    const dayInput = document.getElementById('day');
+    const today = new Date();
+    const iso = today.toISOString().split('T')[0];
+    dayInput.min = iso;
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      err.classList.remove('show');
+      const fd = new FormData(form);
+      const val = k => (fd.get(k) || '').toString().trim();
+      const required = ['owner','phone','petName','petType','service','day','time'];
+      const labels = {owner:'your name',phone:'a phone number',petName:"your pet's name",petType:'pet type',service:'a service',day:'a preferred day',time:'a preferred time'};
+      for(const k of required){
+        if(!val(k)){
+          err.textContent = 'Please add ' + labels[k] + ' so we can help.';
+          err.classList.add('show');
+          const el = document.getElementById(k);
+          if(el){ el.focus(); el.scrollIntoView({behavior:'smooth',block:'center'}); }
+          return;
+        }
+      }
+      if(val('phone').replace(/\D/g,'').length < 10){
+        err.textContent = 'That phone number looks short. Please check it.';
+        err.classList.add('show');
+        document.getElementById('phone').focus();
+        return;
+      }
+      const patient = fd.get('patient') || 'New patient';
+      const prettyDate = new Date(val('day') + 'T12:00:00').toLocaleDateString('en-US',{weekday:'long', month:'short', day:'numeric'});
+      const lines = [
+        'Hi Sandpiper Animal Hospital, I would like to request an appointment.',
+        '',
+        'Owner: ' + val('owner'),
+        'Phone: ' + val('phone'),
+        'Pet: ' + val('petName') + ' (' + val('petType') + ')',
+        'Patient type: ' + patient,
+        'Service: ' + val('service'),
+        'Preferred: ' + prettyDate + ', ' + val('time')
+      ];
+      if(val('notes')) lines.push('Notes: ' + val('notes'));
+      lines.push('', 'Thank you!');
+      const msg = encodeURIComponent(lines.join('\n'));
+      const url = waBase + '?text=' + msg;
+      window.open(url, '_blank', 'noopener');
+      success.classList.add('show');
+      form.style.display = 'none';
+      success.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+  }
+
+  fetch('data/content.json', {cache:'no-cache'})
+    .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(init)
+    .catch(err => {
+      document.getElementById('app').innerHTML =
+        '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:Inter,sans-serif">' +
+        '<div><h2 style="font-family:Georgia,serif;color:#123D2B">Sandpiper Animal Hospital</h2>' +
+        '<p style="color:#5C6B62;margin-top:10px">Content could not be loaded. Please call (772) 337-0801.</p></div></div>';
+      console.error(err);
+    });
+})();
+</script>
+</body>
+</html>
